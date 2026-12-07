@@ -489,7 +489,7 @@ Once you reply, I will suggest a suitable laptop configuration and explain why i
 
 ---
 
-### 8. Summary of the Seven Techniques
+### Summary of the Seven Techniques
 
 | Prompt Type | Main Purpose | Retail Application |
 |---|---|---|
@@ -502,8 +502,19 @@ Once you reply, I will suggest a suitable laptop configuration and explain why i
 | Active Prompting | Ask questions first | Understand customer needs |
 
 ---
+### Comparison:
 
-### 9. Conclusion
+| Prompting Technique | ChatGPT Response – Analysis | Claude Response – Analysis | Better Response |
+|---|---|---|---|
+| **1. Zero-Shot** | Clearly explains five important smartphone features. Uses simple language and gives practical suggestions. | Covers the same features but adds display refresh rate, charging speed, and camera sensor quality. | **Claude** – More detailed and informative. |
+| **2. Few-Shot** | Follows the given examples and provides five useful gaming smartphone requirements. | Follows the requested format and gives a concise recommendation with important gaming features. | **ChatGPT** – More structured and easier to understand. |
+| **3. Chain-of-Thought** | Compares price, RAM, storage, and battery step by step. Gives a clear final recommendation. | Includes the same comparison and adds the percentage price difference and future-proofing explanation. | **Claude** – Provides deeper comparison and reasoning. |
+| **4. Persona Pattern** | Explains front-load and top-load washing machines with simple advantages and a clear recommendation. | Includes additional features such as inverter motor, energy rating, wash programs, and service support. | **Claude** – Gives more complete buying guidance. |
+| **5. Reverse Prompting** | Identifies customer requirements and creates a reusable prompt template with an example. | Adds constraints, follow-up questions, three product options, strengths, drawbacks, and a fictional customer. | **Claude** – More practical and detailed template. |
+| **6. Graph Prompting** | Provides a simple knowledge graph and explains the relationship between customer requirements and recommendations. | Shows relationships using labelled connections and explains how the system filters and ranks products. | **Claude** – Better representation of relationships. |
+| **7. Active Prompting** | Asks five relevant questions with examples to understand customer needs. | Asks the same five questions in a more conversational and compact format. | **ChatGPT** – More explanatory questions with examples. |
+
+###  Conclusion
 
 The seven prompt engineering techniques demonstrate how AI can improve retail and e-commerce shopping experiences.
 
